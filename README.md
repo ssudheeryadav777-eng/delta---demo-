@@ -1,2 +1,2 @@
 # delta---demo-
-this is demo for public class
+this is demo for public  git and & github class
